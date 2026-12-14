@@ -1,0 +1,154 @@
+.hospital-info {
+  width: 100%;
+  color: #172033;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 36px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.hospital-info * {
+  box-sizing: border-box;
+}
+
+.hospital-help {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 36px;
+  padding: 40px 36px;
+  align-items: start;
+}
+
+.hospital-ask h2,
+.hospital-faq h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hospital-section-description {
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.hospital-question-form {
+  margin-top: 20px;
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #f8fafc;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.hospital-question-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  color: #334155;
+}
+
+.hospital-question-form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  resize: vertical;
+  background: #ffffff;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.hospital-question-form textarea:focus,
+.hospital-faq-question:focus-visible {
+  outline: none;
+  border-color: #16834a;
+  box-shadow: 0 0 0 3px rgba(22, 131, 74, 0.15);
+}
+
+.hospital-question-form button {
+  margin-top: 14px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #16834a;
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.hospital-question-form button:hover {
+  background: #126639;
+}
+
+.hospital-success {
+  color: #15803d;
+  font-size: 13px;
+  margin-top: 12px;
+  font-weight: 500;
+  background: #dcfce7;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #bbf7d0;
+}
+
+.hospital-faq-item {
+  margin-bottom: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: border-color 0.15s ease;
+}
+
+.hospital-faq-item:hover {
+  border-color: #cbd5e1;
+}
+
+.hospital-faq-question {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  border: none;
+  background: #ffffff;
+  color: #172033;
+  text-align: left;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.hospital-faq-question:hover {
+  background: #f8fafc;
+}
+
+.hospital-faq-answer {
+  margin: 0;
+  padding: 0 20px 16px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+  border-top: 1px dashed #f1f5f9;
+  padding-top: 12px;
+}
+
+@media (max-width: 900px) {
+  .hospital-help {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 30px 20px;
+  }
+}
